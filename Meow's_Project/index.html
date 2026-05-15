@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gushwork | Manufacturing Solutions</title>
+    <meta name="description" content="Discover our versatile applications across industries. High-quality manufacturing solutions for Fishnet, Packaging, and Technical Textiles.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Sticky Header (Appears after first fold) -->
+    <header id="sticky-header" class="sticky-header" aria-hidden="true">
+        <div class="container">
+            <div class="logo">Gushwork</div>
+            <nav class="sticky-nav">
+                <a href="#applications">Applications</a>
+                <a href="#catalogue">Catalogue</a>
+                <button class="btn btn-primary">Contact Us</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Navigation -->
+    <nav class="main-nav" id="main-nav">
+        <div class="container">
+            <div class="logo">Gushwork</div>
+            <div class="nav-links">
+                <a href="#applications">Applications</a>
+                <a href="#catalogue">Catalogue</a>
+            </div>
+            <button class="btn btn-outline">Log In</button>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section (First Fold) -->
+        <section class="hero" id="hero-section">
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <h1>Innovating the Future of Manufacturing</h1>
+                    <p>Delivering high-performance materials and advanced solutions across diverse industries.</p>
+                    <button class="btn btn-primary btn-large">Explore Solutions</button>
+                </div>
+                <div class="hero-image-wrapper">
+                    <!-- Placeholder for hero visual -->
+                    <div class="hero-visual"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Carousel Section -->
+        <section id="applications" class="applications-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Versatile Applications Across Industries</h2>
+                    <div class="carousel-controls">
+                        <button id="carousel-prev" class="carousel-btn" aria-label="Previous slide">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+                        </button>
+                        <button id="carousel-next" class="carousel-btn" aria-label="Next slide">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="carousel-container">
+                    <div class="carousel-track" id="carousel-track">
+                        <!-- Card 1 -->
+                        <div class="carousel-card">
+                            <div class="card-image-wrapper" data-zoom="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&q=80&w=1200">
+                                <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&q=80&w=600" alt="Fishnet Manufacturing" class="card-img">
+                                <div class="zoom-preview-overlay">
+                                    <div class="zoom-cursor"></div>
+                                </div>
+                            </div>
+                            <div class="card-content">
+                                <h3>Fishnet Manufacturing</h3>
+                                <p>High-tensile strength nets engineered for durability in extreme marine conditions.</p>
+                            </div>
+                        </div>
+
+                        <!-- Card 2 -->
+                        <div class="carousel-card">
+                            <div class="card-image-wrapper" data-zoom="https://images.unsplash.com/photo-1555626906-fcf10d6851b4?auto=format&fit=crop&q=80&w=1200">
+                                <img src="https://images.unsplash.com/photo-1555626906-fcf10d6851b4?auto=format&fit=crop&q=80&w=600" alt="Packaging Materials" class="card-img">
+                                <div class="zoom-preview-overlay">
+                                    <div class="zoom-cursor"></div>
+                                </div>
+                            </div>
+                            <div class="card-content">
+                                <h3>Packaging Materials</h3>
+                                <p>Sustainable, heavy-duty industrial packaging solutions for global logistics.</p>
+                            </div>
+                        </div>
+
+                        <!-- Card 3 -->
+                        <div class="carousel-card">
+                            <div class="card-image-wrapper" data-zoom="https://images.unsplash.com/photo-1618218168350-6e7c81151b64?auto=format&fit=crop&q=80&w=1200">
+                                <img src="https://images.unsplash.com/photo-1618218168350-6e7c81151b64?auto=format&fit=crop&q=80&w=600" alt="Technical Textiles" class="card-img">
+                                <div class="zoom-preview-overlay">
+                                    <div class="zoom-cursor"></div>
+                                </div>
+                            </div>
+                            <div class="card-content">
+                                <h3>Technical Textiles</h3>
+                                <p>Advanced woven fabrics designed for specialized automotive and medical use.</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Card 4 (To demonstrate scrolling) -->
+                        <div class="carousel-card">
+                            <div class="card-image-wrapper" data-zoom="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&q=80&w=1200">
+                                <img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&q=80&w=600" alt="Construction Materials" class="card-img">
+                                <div class="zoom-preview-overlay">
+                                    <div class="zoom-cursor"></div>
+                                </div>
+                            </div>
+                            <div class="card-content">
+                                <h3>Construction Materials</h3>
+                                <p>Reinforced polymers and composites for modern infrastructural projects.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- The globally positioned zoomed image viewer -->
+                    <div id="zoom-viewer" class="zoom-viewer">
+                        <img id="zoom-viewer-img" src="" alt="Zoomed Preview">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Lead Gen Form Section -->
+        <section id="catalogue" class="catalogue-section">
+            <div class="container catalogue-container">
+                <div class="catalogue-content">
+                    <h2>Ready to elevate your operations?</h2>
+                    <p>Request our comprehensive product catalogue and detailed specifications.</p>
+                </div>
+                <div class="catalogue-form-wrapper">
+                    <h3>Who do we email the entire catalogue?</h3>
+                    <form id="catalogue-form" class="catalogue-form">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" placeholder="Jane Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Work Email</label>
+                            <input type="email" id="email" name="email" placeholder="jane@company.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="company">Company Name</label>
+                            <input type="text" id="company" name="company" placeholder="Acme Corp">
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Request Catalogue</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="logo">Gushwork</div>
+            <p>&copy; 2026 Gushwork Inc. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
